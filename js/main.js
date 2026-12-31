@@ -839,6 +839,7 @@
       return;
     }
     removeAuraGesture();
+    flushQueuedAura();
     attemptAura();
   }
 

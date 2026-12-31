@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-labelledby="elm-t elm-d" class="sigil-svg">
+  <title id="elm-t">The Eternal Loop — minimal emblem</title>
+  <desc id="elm-d">Minimal Eternal Loop emblem: two interlocked loops, a celestial spire and a violet gem.</desc>
+  <defs>
+  <linearGradient id="elm-chrome" x1="28" y1="16" x2="210" y2="224" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".1" stop-color="#e8e4f3"/>
+    <stop offset=".22" stop-color="#9a93b0"/>
+    <stop offset=".34" stop-color="#f6f3ff"/>
+    <stop offset=".46" stop-color="#c2bbd6"/>
+    <stop offset=".58" stop-color="#6e6787"/>
+    <stop offset=".7" stop-color="#e9e4f8"/>
+    <stop offset=".82" stop-color="#a49cba"/>
+    <stop offset=".92" stop-color="#d9d3e8"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="elm-spire" x1="120" y1="26" x2="120" y2="214" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fbf9ff"/>
+    <stop offset=".18" stop-color="#d5cee6"/>
+    <stop offset=".36" stop-color="#8d86a3"/>
+    <stop offset=".5" stop-color="#f5f2ff"/>
+    <stop offset=".64" stop-color="#7c7494"/>
+    <stop offset=".82" stop-color="#cfc8e2"/>
+    <stop offset="1" stop-color="#f8f6ff"/>
+  </linearGradient>
+  <linearGradient id="elm-gem" x1="112" y1="102" x2="126" y2="142" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fbf4ff"/>
+    <stop offset=".22" stop-color="#d7b8ff"/>
+    <stop offset=".45" stop-color="#9a63ff"/>
+    <stop offset=".68" stop-color="#5b2bc4"/>
+    <stop offset=".88" stop-color="#2a0f63"/>
+    <stop offset="1" stop-color="#150735"/>
+  </linearGradient>
+  <linearGradient id="elm-star" x1="120" y1="2" x2="120" y2="46" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".4" stop-color="#efe6ff"/>
+    <stop offset=".75" stop-color="#c0a6ff"/>
+    <stop offset="1" stop-color="#8a5cf0"/>
+  </linearGradient>
+  <radialGradient id="elm-bloom" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#a685ff" stop-opacity=".34"/>
+    <stop offset=".5" stop-color="#7c4dff" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#7c4dff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="elm-gemglow" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#c9adff" stop-opacity=".6"/>
+    <stop offset=".5" stop-color="#7a45e0" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#7a45e0" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="elm-mR" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240">
+    <rect width="240" height="240" fill="#fff"/>
+    <circle cx="120" cy="92.3" r="9.2" fill="#000"/>
+  </mask>
+  <mask id="elm-mL" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240">
+    <rect width="240" height="240" fill="#fff"/>
+    <circle cx="120" cy="147.7" r="9.2" fill="#000"/>
+  </mask>
+  <mask id="elm-mB" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240">
+    <rect width="240" height="240" fill="#000"/>
+    <circle cx="120" cy="147.7" r="16" fill="#fff"/>
+  </mask>
+  <filter id="elm-starGlow" x="-90%" y="-90%" width="280%" height="280%">
+    <feGaussianBlur stdDeviation="2.4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  </defs>
+  <path class="sigil-spindle" d="M120 26C123 62 128 94 128 120C128 146 123 178 120 214C117 178 112 146 112 120C112 94 117 62 120 26Z" fill="url(#elm-spire)" stroke="#07050f" stroke-width="1.6"/>
+  <g class="sigil-star sigil-star--lg"><path d="M120 3Q122.6 18.6 136 24Q122.6 29.4 120 45Q117.4 29.4 104 24Q117.4 18.6 120 3Z" fill="url(#elm-star)"/></g>
+  <g class="sigil-loops">
+    <g class="sigil-weave sigil-weave--r" mask="url(#elm-mR)">
+      <path class="sigil-casing" d="M154 46C144 74 108 94 108 120C108 146 144 166 154 194C164 166 200 146 200 120C200 94 164 74 154 46Z" pathLength="1" stroke="#06040d" stroke-width="12"/>
+      <path class="sigil-loop sigil-loop--r" d="M154 46C144 74 108 94 108 120C108 146 144 166 154 194C164 166 200 146 200 120C200 94 164 74 154 46Z" pathLength="1" stroke="url(#elm-chrome)" stroke-width="5.4"/>
+    </g>
+    <g class="sigil-weave sigil-weave--l" mask="url(#elm-mL)">
+      <path class="sigil-casing" d="M86 46C96 74 132 94 132 120C132 146 96 166 86 194C76 166 40 146 40 120C40 94 76 74 86 46Z" pathLength="1" stroke="#06040d" stroke-width="12"/>
+      <path class="sigil-loop sigil-loop--l" d="M86 46C96 74 132 94 132 120C132 146 96 166 86 194C76 166 40 146 40 120C40 94 76 74 86 46Z" pathLength="1" stroke="url(#elm-chrome)" stroke-width="5.4"/>
+    </g>
+    <g class="sigil-weave sigil-weave--o" mask="url(#elm-mB)">
+      <path class="sigil-casing sigil-casing--o" d="M154 46C144 74 108 94 108 120C108 146 144 166 154 194C164 166 200 146 200 120C200 94 164 74 154 46Z" pathLength="1" stroke="#06040d" stroke-width="12"/>
+      <path class="sigil-loop sigil-loop--o" d="M154 46C144 74 108 94 108 120C108 146 144 166 154 194C164 166 200 146 200 120C200 94 164 74 154 46Z" pathLength="1" stroke="url(#elm-chrome)" stroke-width="5.4"/>
+    </g>
+  </g>
+  <g class="sigil-gem">
+    <circle class="sigil-gem-halo" cx="120" cy="121" r="30" fill="url(#elm-gemglow)"/>
+    <path class="sigil-gem-bezel" d="M120 99L134 121L120 145L106 121Z" fill="#0b0618" stroke="url(#elm-chrome)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path class="sigil-gem-core" d="M120 104L129.5 121L120 140L110.5 121Z" fill="url(#elm-gem)"/>
+    <path class="sigil-gem-facet" d="M120 104L120 121L110.5 121Z" fill="#f6eeff" opacity=".46"/>
+    <path class="sigil-gem-facet" d="M120 104L129.5 121L120 121Z" fill="#b58cff" opacity=".3"/>
+    <path class="sigil-gem-facet" d="M120 121L129.5 121L120 140Z" fill="#2a1059" opacity=".36"/>
+    <path class="sigil-gem-facet" d="M120 121L110.5 121L120 140Z" fill="#6c3fd6" opacity=".26"/>
+    <path class="sigil-gem-spark" d="M114 108Q115 112.6 119 113.6Q115 114.6 114 119.2Q113 114.6 109 113.6Q113 112.6 114 108Z" fill="#fff" opacity=".92"/>
+  </g>
+</svg>

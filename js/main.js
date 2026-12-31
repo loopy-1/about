@@ -891,7 +891,10 @@
     startEnterMusic();
   }
 
-  if (enterBtn && enterMusic) enterBtn.addEventListener("click", startEnterMusic);
+  if (enterBtn && enterMusic) enterBtn.addEventListener("click", () => {
+    startEnterMusic();
+    startAuraSession();
+  });
   if (skipBtn) skipBtn.addEventListener("click", handleSkipClick);
   if (auraMusic && doc.classList.contains("intro-pending")) {
     if (doc.classList.contains("restarting")) {

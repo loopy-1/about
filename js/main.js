@@ -898,16 +898,14 @@
   if (skipBtn) skipBtn.addEventListener("click", handleSkipClick);
   if (auraMusic && doc.classList.contains("intro-pending")) {
     if (doc.classList.contains("restarting")) {
-      window.setTimeout(() => {
-        if (
-          doc.classList.contains("intro-pending") &&
-          !doc.classList.contains("loop-entered") &&
-          enterBtn &&
-          !enterBtn.disabled
-        ) {
-          startAuraSession();
-        }
-      }, 3550);
+      if (
+        doc.classList.contains("intro-pending") &&
+        !doc.classList.contains("loop-entered") &&
+        enterBtn &&
+        !enterBtn.disabled
+      ) {
+        startAuraSession();
+      }
     } else {
       startAuraSession();
     }

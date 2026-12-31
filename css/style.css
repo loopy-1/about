@@ -4597,7 +4597,7 @@ html.restarting .blink__rose-stage {
 }
 
 .vanish-words__word--3 {
-  animation-name: tagline-hide-3;
+  animation: tagline-hide-3-short 2s linear infinite;
 }
 
 @keyframes tagline-hide-1 {
@@ -4642,6 +4642,15 @@ html.restarting .blink__rose-stage {
   90%, 100% {
     opacity: 1;
     filter: blur(0);
+  }
+}
+
+@keyframes tagline-hide-3-short {
+  0%, 50% {
+    opacity: 1;
+  }
+  52.5%, 100% {
+    opacity: 0;
   }
 }
 

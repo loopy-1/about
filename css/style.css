@@ -62,6 +62,14 @@
   src: url("../assets/fonts/space-mono-latin-700.woff2") format("woff2");
 }
 
+@font-face {
+  font-family: "Zeus Borne";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/zeus-borne.otf") format("opentype");
+}
+
 :root {
   --bg: #030208;
   --charcoal: #08060f;
@@ -5588,4 +5596,71 @@ body {
   .entry__title {
     font-size: clamp(1.75rem, 4.8vh, 2.4rem);
   }
+}
+
+.not-list {
+  display: grid;
+  gap: 0;
+  max-width: 760px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.not-list__item {
+  position: relative;
+  margin: 0;
+  padding: 0.85rem 0 0.85rem 1.6rem;
+  border-bottom: 1px solid rgba(184, 178, 202, 0.1);
+  font-family: var(--font-serif);
+  font-size: clamp(1.28rem, 1.7vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.004em;
+  color: var(--silver);
+  transition: color 0.3s ease;
+}
+
+.not-list__item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: calc(0.85rem + 0.725em);
+  width: 14px;
+  height: 1px;
+  background: var(--rose-bright);
+  opacity: 0.55;
+  transition:
+    opacity 0.3s ease,
+    width 0.3s var(--ease);
+}
+
+.not-list__item:hover {
+  color: var(--silver-bright);
+}
+
+.not-list__item:hover::before {
+  width: 20px;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .not-list__item {
+    padding: 0.75rem 0 0.75rem 1.35rem;
+  }
+
+  .not-list__item::before {
+    top: calc(0.75rem + 0.725em);
+    width: 10px;
+  }
+
+  .not-list__item:hover::before {
+    width: 14px;
+  }
+}
+
+.not-my-thing .section-title,
+.not-my-thing .not-list__item {
+  font-family: "Zeus Borne", var(--font-display);
+  font-weight: 400;
 }
